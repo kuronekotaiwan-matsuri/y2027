@@ -19,7 +19,7 @@
 | Google Cloud（プロジェクト `kuronekotaiwan-2027`） | GA と Search Console を Claude Code から読むための API とサービスアカウント | 運用（手元のみ） | `.mcp.json`、`scripts/ga-mcp-login.cmd`、`scripts/gsc-mcp/server.py` | 無料（課金は無効のまま） |
 | PyPI（`analytics-mcp`、`mcp` など） | 上の MCP サーバーの依存。`uv` / `uvx` が取る | 運用（手元のみ） | `.mcp.json`（`analytics-mcp==0.7.0`）、`server.py` 先頭の inline metadata | 無料 |
 | Instagram（`@kuronekotw_fes`） | 告知の窓口。サイトからはリンクするだけで、埋め込みや API は使わない | リンク先 | `src/config/site.ts` の `instagram` | 無料 |
-| UptimeRobot | サイトの死活監視（monitor ID `804550222`）。外から定期的にアクセスするだけで、サイトには何も埋め込まない | 運用 | 管理画面で設定 | 未確認 |
+| UptimeRobot | サイトの死活監視（monitor ID `804550222`）。外から定期的にアクセスするだけで、サイトには何も埋め込まない | 運用 | 管理画面で設定 | 無料（Free プラン） |
 | Claude Code のプラグイン | 推敲（`yomiyasu@yomiyasu`、GitHub `nanaism/yomiyasu`）と見た目の指針（`frontend-design`） | 制作（手元のみ） | `.claude/settings.json`、`.claude/settings.local.json` | — |
 | GitHub API（リリース情報） | `/polish` が yomiyasu の最新版を確かめる | 制作（手元のみ） | `scripts/yomiyasu-check-update.mjs` | 無料（認証なし） |
 
