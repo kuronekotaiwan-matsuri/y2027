@@ -37,6 +37,7 @@ https://kuronekotaiwan-matsuri.github.io/y2027/<path>?utm_source=<source>&utm_me
 - medium の `social`、`referral`、`email` は、GA4 の既定のチャネルグループでそれぞれ Organic Social、Referral、Email に入る（[GA4 のチャネルの定義](https://support.google.com/analytics/answer/9756891)、2026-12-18 確認）。
 - `qr` は既定のチャネルのどれにも当たらず Unassigned に入る。QR の流入は「セッションの参照元/メディア」で `flyer / qr` のように見る。チャネルとしてまとめたくなったら、GA4 の管理画面でカスタムチャネルグループを作る。
 - 出店者や出演者の SNS に置いてもらうリンクは、source を媒体（`instagram` など）、medium を `social` にし、誰の投稿かは `utm_content` で分ける（例: `shop-<出店者の ID>`）。
+- PR 用のゲームは、source を `pr-game`、medium を `referral` にし、どのゲームかは `utm_content` に 2 桁の通し番号（`01`、`02`、…）で書く。台帳の id は `pr-game-01` の形にする。
 - 期間の決まった告知（出店者の募集、開催直前の告知など）は、campaign を語彙に足して分ける（例: `shop-recruit`）。
 
 ## 台帳の約束

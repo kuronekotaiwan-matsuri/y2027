@@ -27,6 +27,7 @@ export const TRACKING_SOURCES = {
   line: 'LINE（公式アカウント、グループ、オープンチャット）',
   flyer: 'チラシ',
   poster: 'ポスター、店頭の掲示',
+  'pr-game': 'PR 用のゲーム。どのゲームかは utm_content に 2 桁の通し番号（01、02、…）で書く',
 } as const;
 
 /** utm_campaign。何のために出したリンクか */
@@ -66,4 +67,15 @@ export const trackingLinks: TrackingLink[] = [
     content: 'bio',
     placement: '公式 Instagram（@kuronekotw_fes）のプロフィール欄のリンク',
     issued: '2026-12-18',
-  },];
+  },
+  {
+    id: 'pr-game-01',
+    path: '/',
+    source: 'pr-game',
+    medium: 'referral',
+    campaign: 'always',
+    content: '01',
+    placement: 'PR 用のゲーム 01 から公式サイトへのリンク',
+    issued: '2026-12-18',
+  },
+];
