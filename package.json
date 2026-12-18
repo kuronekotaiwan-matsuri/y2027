@@ -8,7 +8,9 @@
     "lint": "eslint .",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "links": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/tracking-links.mts",
+    "links:qr": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/tracking-links.mts --qr"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",
@@ -26,10 +28,12 @@
   "devDependencies": {
     "@types/hast": "^3.0.5",
     "@types/node": "^24.0.0",
+    "@types/qrcode": "^1.5.6",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.3.6",
+    "qrcode": "^1.5.4",
     "typescript": "^5.9.3",
     "vitest": "^5.0.2"
   }
