@@ -10,6 +10,7 @@
 - デザインシステム: `docs/design-system.md`（デザイン工程で作成）
 - 外部サービスの一覧: `README.md` の「インフラ」節（ルールは `.claude/rules/infra-readme.md`）。アカウント、費用などの詳細は `docs/infrastructure.md`。足す・やめるときは両方を更新する
 - 外に出すリンク（UTM 付き）の台帳と規則: `docs/tracking-links.md`（ルールは `.claude/rules/tracking-links.md`）
+- PR 用のゲーム（`public/games/NN/`、サイトからはリンクしない）: `docs/games.md`
 - 過去サイト: `../y2026`, `../y2025`。参考程度に見る。踏襲する義務はなく、GitHub Pages で動作すればよい
 - 公開URL: `https://kuronekotaiwan-matsuri.github.io/y2027/`（`basePath` は `/y2027`）
 
