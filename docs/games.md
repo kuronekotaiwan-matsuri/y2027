@@ -7,8 +7,9 @@
 | 番号 | ファイル | 公開 URL | 公開した日 |
 |---|---|---|---|
 | 01 | `public/games/01/index.html`（黒猫店長のスプーン風船割り） | https://kuronekotaiwan-matsuri.github.io/y2027/games/01/ | 2026-12-18 |
+| 02 | `public/games/02/index.html`（黒猫のおみくじ） | https://kuronekotaiwan-matsuri.github.io/y2027/games/02/ | 2026-12-27（紹介の記録はまだ） |
 
-- 番号は 2 桁の通し番号で、`docs/tracking-links.md` の `utm_content` の番号と一致させる。次のゲームは `public/games/02/index.html` に置く。
+- 番号は 2 桁の通し番号で、`docs/tracking-links.md` の `utm_content` の番号と一致させる。次のゲームは `public/games/03/index.html` に置く。
 - `public/` の中身はビルドでそのまま `out/` に写り、GitHub Pages で公開される。
 
 ## サイトとのつながり

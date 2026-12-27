@@ -78,4 +78,14 @@ export const trackingLinks: TrackingLink[] = [
     placement: 'PR 用のゲーム 01（/games/01/、黒猫店長のスプーン風船割り）の下部の「公式サイトを見る」',
     issued: '2026-12-18',
   },
+  {
+    id: 'pr-game-02',
+    path: '/',
+    source: 'pr-game',
+    medium: 'referral',
+    campaign: 'always',
+    content: '02',
+    placement: 'PR 用のゲーム 02（/games/02/、黒猫のおみくじ）の下部の「公式サイトを見る」',
+    issued: '2026-12-27',
+  },
 ];
